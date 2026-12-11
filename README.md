@@ -87,7 +87,3 @@ model/               النموذج + config.json (τ)
 training/train.py    كود التدريب بالتعلم المنقول
 evaluation/          نتائج التقييم والاختبارات الفعلية
 ```
-
-## ترخيص النموذج | Model licence
-
-`tonghahaha/trashnet-resnet18` — MIT. Dataset: TrashNet (garythung/trashnet).
