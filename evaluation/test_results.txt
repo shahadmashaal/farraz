@@ -1,0 +1,9 @@
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+9 passed, 1 warning in 2.83s
+
+Suite: backend/tests/test_workflow.py (FastAPI TestClient, real model inference, real SQLite DB)
+Covers: register/login, verified outcome (with agent trace order), local-rule preference (MWAN, Riyadh),
+fallback A (low confidence), fallback B (stale rules), fallback C (broken source traceability, admin flag),
+upload validation + auth guard, history + feedback validation, admin role access control.
+Run: cd backend && python3 -m pytest tests/ -q
+Date: 2026-12-02

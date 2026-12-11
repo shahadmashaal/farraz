@@ -1,0 +1,135 @@
+{
+  "dataset": "TrashNet dataset-resized (all 2,527 images)",
+  "n_images": 2527,
+  "accuracy": 0.9818,
+  "macro_precision": 0.9793,
+  "macro_recall": 0.9824,
+  "macro_f1": 0.9808,
+  "per_class": {
+    "cardboard": {
+      "precision": 0.9926,
+      "recall": 0.995,
+      "f1": 0.9938,
+      "support": 403
+    },
+    "glass": {
+      "precision": 0.978,
+      "recall": 0.976,
+      "f1": 0.977,
+      "support": 501
+    },
+    "metal": {
+      "precision": 0.971,
+      "recall": 0.9805,
+      "f1": 0.9757,
+      "support": 410
+    },
+    "paper": {
+      "precision": 0.9949,
+      "recall": 0.9865,
+      "f1": 0.9907,
+      "support": 594
+    },
+    "plastic": {
+      "precision": 0.975,
+      "recall": 0.971,
+      "f1": 0.973,
+      "support": 482
+    },
+    "trash": {
+      "precision": 0.9643,
+      "recall": 0.9854,
+      "f1": 0.9747,
+      "support": 137
+    }
+  },
+  "labels": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "confusion_matrix": [
+    [
+      401,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      489,
+      3,
+      1,
+      8,
+      0
+    ],
+    [
+      0,
+      5,
+      402,
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      3,
+      586,
+      2,
+      2
+    ],
+    [
+      1,
+      6,
+      5,
+      0,
+      468,
+      2
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      135
+    ]
+  ],
+  "tau": 0.9,
+  "tau_method": "Trade-off analysis on all 2,527 images. Youden's J peaks at 0.98 (92.9% coverage, 99.53% accepted accuracy); tau=0.90 was selected for the prototype as it keeps 96.8% coverage at 99.14% accepted accuracy, giving better usability on user photos that sit outside the TrashNet distribution. Full trade-off table in results.json:tau_tradeoff.",
+  "model": "tonghahaha/trashnet-resnet18 (ResNet18 fine-tuned on TrashNet, MIT licence)",
+  "evaluated_at": "2026-12-02",
+  "caveat": "The pretrained checkpoint's training split is not published, so these figures evaluate the model on the TrashNet dataset rather than a strict held-out test set.",
+  "tau_tradeoff": {
+    "0.6": {
+      "coverage": 0.992,
+      "acc_accepted": 0.986
+    },
+    "0.8": {
+      "coverage": 0.979,
+      "acc_accepted": 0.9903
+    },
+    "0.9": {
+      "coverage": 0.968,
+      "acc_accepted": 0.9914
+    },
+    "0.95": {
+      "coverage": 0.953,
+      "acc_accepted": 0.9929
+    },
+    "0.98": {
+      "coverage": 0.929,
+      "acc_accepted": 0.9953
+    },
+    "0.99": {
+      "coverage": 0.907,
+      "acc_accepted": 0.9961
+    }
+  }
+}
